@@ -2,12 +2,10 @@
 This document is intended to extend the **cloudscript-engine** [README.md](https://github.com/StarbreezeStudios/cloudscript-engine/blob/feat/readme-first-version/README.md) information.
 
 ## Project structure and handlers format
-In order to use this framework you should have to organize your project in an specific way and write your handlers in a 
-specific way.
+In order to use this framework have to organize your project and write your handlers in a specific way.
 
 ### Global variables resolution
-Cloudscript code is intended to take some variables as globals as explained here:
-https://docs.microsoft.com/en-us/gaming/playfab/features/automation/cloudscript/writing-custom-cloudscript
+Cloudscript code is intended to take some variables as globals as explained [here](https://docs.microsoft.com/en-us/gaming/playfab/features/automation/cloudscript/writing-custom-cloudscript)
 
 These globals variables are:
 * server
