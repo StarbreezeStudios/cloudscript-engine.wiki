@@ -23,13 +23,13 @@ Create a file named `credentials.json` containing your secret keys by title as f
 ```  
 
 ## Execute cloudscript engine
-In order to have cloudscript server runnig, just execute
+In order to have cloudscript server running, just execute
 
 ```bash
 $ csengine <YOUR-TITLE> <PATH-TO-YOUR-HANDLERS-FILE>
 Cloudscript Engine running at http://localhost:3000
 ```
-Now you only have to change your playfab client to use the locahost endpoint
+Now you only have to change your playfab client to use the localhost endpoint
 
 ## Project structure and handlers format
 In order to use this framework you should have to organize your project in an specific way and write your handlers in a 
