@@ -1,42 +1,12 @@
 ## Description
-Framework designed to develop playfab's cloudscript handlers that lets you debug your handlers code locally, pack all 
-handlers in just one file and deploy them.
-
-## Installation  
-  
-Add `cloudscript-engine` to your list of dependencies in `package.json`:  
-  
-```bash  
-$ npm install cloudscript-engine  
-```  
-  
-## Setting up credentials file  
-  
-Create a file named `credentials.json` containing your secret keys by title as fllows:
-
-```json
-{
-	"TITLE1": "TITLE-1-SECRET",
-	"TITLE2": "TITLE-2-SECRET",
-	...
-}
-```  
-
-## Execute cloudscript engine
-In order to have cloudscript server running, just execute
-
-```bash
-$ csengine <YOUR-TITLE> <PATH-TO-YOUR-HANDLERS-FILE>
-Cloudscript Engine running at http://localhost:3000
-```
-Now you only have to change your playfab client to use the localhost endpoint
+This document is intended to extend the **cloudscript-engine** [README.md](https://github.com/StarbreezeStudios/cloudscript-engine/blob/feat/readme-first-version/README.md) information.
 
 ## Project structure and handlers format
 In order to use this framework you should have to organize your project in an specific way and write your handlers in a 
 specific way.
 
 ### Global variables resolution
-Cloudscript code is intented to take some variables as globals as explained here:
+Cloudscript code is intended to take some variables as globals as explained here:
 https://docs.microsoft.com/en-us/gaming/playfab/features/automation/cloudscript/writing-custom-cloudscript
 
 These globals variables are:
