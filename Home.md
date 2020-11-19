@@ -8,13 +8,13 @@ In order to use this framework have to organize your project and write your hand
 As a suggestion, your project should have the following structure
 
 ```
-.<br>
-+-- src<br>
-|   +-- index.js<br>
-|   +-- handlers<br>
-|       +-- sample_handler_1.js<br>
-|       +-- sample_handler_2.js<br>
-+-- test<br>
+.
++-- src
+|   +-- index.js
+|   +-- handlers
+|       +-- sample_handler_1.js
+|       +-- sample_handler_2.js
++-- test
 +-- package.json
 ```
 
