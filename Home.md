@@ -62,8 +62,20 @@ module.exports = (globals) => (args, context) => {
 You have to setup your client project to use http://localhost:3000 instead of the default playfab endpoint.
 
 ## Build your project
-To build a single file package with all your projects
+Build a single file package with all your handlers with.
+
+```bash  
+$ cloudscript build <source> [bundle_path] 
+``` 
+where **source** is the location of your **index.js** and **bundle_path** is the target bundle js file.
+
 
 
 ## Deploy your project
+Deploy your shiny handlers to playfab with
+
+```bash  
+$ cloudscript upload [options] <title> [bundle_path]
+``` 
+where **title** is the playfab title you want to deploy your bundle to.
 
