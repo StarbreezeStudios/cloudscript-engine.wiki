@@ -4,6 +4,19 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 ## Project structure and handlers format
 In order to use this framework have to organize your project and write your handlers in a specific way.
 
+### Project structure.
+As a suggestion, your project should have the following structure
+.
++-- _config.yml
++-- src
+|   +-- index.js
+|   +-- handlers
+|       +-- sample_handler_1.js
+|       +-- sample_handler_2.js
++-- test
+
+Your index.js. must export an object with handlers' names as key and handlers' function as values
+
 ### Global variables resolution
 Cloudscript code is intended to take some variables as globals as explained [here](https://docs.microsoft.com/en-us/gaming/playfab/features/automation/cloudscript/writing-custom-cloudscript)
 
@@ -18,12 +31,10 @@ These globals variables are:
 As these variables are not available in local environment, cloudscript engine mocks some of them. Currently we only 
 support the use of server, log and currentPlayerId variables.
 
-
-
 ### Simple handler example:
 
-A simple handlers is structured as in the following code snippet. It exports a function that takes global variables and 
-returns your final handler function.
+A simple handler is structured as in the following code snippet. <br>It exports a function that takes global variables and 
+returns your final handler function. This last function has the common handler format, taking two arguments: **args** and **context**.
 Within your function you have all these global variables available. You can use the same approach for aside functions 
 injecting globals variables to them.
 
@@ -47,9 +58,11 @@ module.exports = (globals) => (args, context) => {
 ```
 
 ## Setting up playfab client
-Change your project to use http://localhost:3000 instead of the default playfab endpoint
+You have to setup your client project to use http://localhost:3000 instead of the default playfab endpoint.
 
 ## Build your project
+To build a single file package with all your projects
+
 
 ## Deploy your project
 
