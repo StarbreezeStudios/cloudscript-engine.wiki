@@ -5,7 +5,7 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 In order to use this framework have to organize your project and write your handlers in a specific way.
 
 ### Project structure.
-As a suggestion, your project should have the following structure
+As a suggestion, your project could have the following structure. The only requirement is that your **index.js** file must export an object with handlers' names as key and handlers' function as values.
 
 ```
 .
@@ -17,8 +17,6 @@ As a suggestion, your project should have the following structure
 +-- test
 +-- package.json
 ```
-
-Your index.js. must export an object with handlers' names as key and handlers' function as values
 
 ### Global variables resolution
 Cloudscript code is intended to take some variables as globals as explained [here](https://docs.microsoft.com/en-us/gaming/playfab/features/automation/cloudscript/writing-custom-cloudscript)
