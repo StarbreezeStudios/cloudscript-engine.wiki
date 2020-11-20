@@ -81,3 +81,5 @@ $ cloudscript upload [options] <title> [bundle_path]
 ``` 
 where **title** is the playfab title you want to deploy your bundle to.
 
+## Debug handlers using **cloudscript-engine**
+[here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
