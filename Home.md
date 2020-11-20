@@ -82,4 +82,12 @@ $ cloudscript upload [options] <title> [bundle_path]
 where **title** is the playfab title you want to deploy your bundle to.
 
 ## Debug handlers using **cloudscript-engine**
-[here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
+You can attach your favorite debugger to **cloudscript-engine**'s process to debug your handlers.
+Simply add the **--inspect** (or **-i**) option to enable Node.js inspector:
+
+```bash
+$ csengine run -t <YOUR_TITLE> <PATH_TO_YOUR_HANDLERS_FILE> --inspect
+Debugger listening on ws://127.0.0.1:9229/...
+```
+
+A brief tutorial on how to debug your handlers running the engine is[here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
