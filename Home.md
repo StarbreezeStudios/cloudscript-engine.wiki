@@ -6,8 +6,8 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Setting up playfab client](#setting-up-playfab-client)
 * [Build your project](#build-your-project)
 * [Deploy your project](#deploy-your-project)
-* Debugging handlers using **cloudscript-engine**
-* Monitoring file changes
+* [Debugging handlers using **cloudscript-engine**](##debugging-handlers-using-cloudscript-engine)
+* [Monitoring file changes](#monitoring-file-changes)
 
 ## Project structure and handlers format
 In order to use this framework have to organize your project and write your handlers in a specific way.
