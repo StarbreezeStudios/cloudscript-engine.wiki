@@ -50,10 +50,12 @@ module.exports = (globals) => (args, context) => {
 
   const userInfoResult = server.GetUserAccountInfo({PlayFabId: currentPlayerId});  
   const userName = userInfoResult.UserInfo.TitleInfo.DisplayName;  
+
   log.debug("currentPlayerId: " + currentPlayerId);  
   log.debug("userInfoResult: " + JSON.stringify(userInfoResult));  
   log.debug("user name: " + userName);  
   log.debug("args: " + JSON.stringify(args));  
+
   return "Ok";  
 };
 ```
