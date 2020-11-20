@@ -1,6 +1,14 @@
 ## Description
 This document is intended to extend the **cloudscript-engine** [README.md](https://github.com/StarbreezeStudios/cloudscript-engine/blob/feat/readme-first-version/README.md) information.
 
+## Table of contents
+* Project structure and handlers format
+* Setting up playfab client
+* Build your project
+* Deploy your project
+* Debugging handlers using **cloudscript-engine**
+* Monitoring file changes
+
 ## Project structure and handlers format
 In order to use this framework have to organize your project and write your handlers in a specific way.
 
@@ -81,7 +89,7 @@ $ cloudscript upload [options] <title> [bundle_path]
 ``` 
 where **title** is the playfab title you want to deploy your bundle to.
 
-## Debug handlers using **cloudscript-engine**
+## Debugging handlers using **cloudscript-engine**
 You can attach your favorite debugger to **cloudscript-engine**'s process to debug your handlers.
 Simply add the **--inspect** (or **-i**) option to enable Node.js inspector:
 
@@ -93,7 +101,7 @@ Debugger listening on ws://127.0.0.1:9229/...
 A brief tutorial on how to debug your handlers running the engine is [here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
 
 
-## Monitoring file changes.
+## Monitoring file changes
 **cloudscript-engine** can watch changes on the source directory where you store your handlers so you only have to
 save your files and relax. **cloudscript-engine** will reload and your new changes will be available for you.
 Simply add the **--monitor** (or **-m**) option to enable file monitoring:
