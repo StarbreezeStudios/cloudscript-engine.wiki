@@ -2,4 +2,19 @@
 This tutorial shows a brief example on how to debug your handlers using **cloudscript-engine**'s inspect option
 
 ## Running **cloudscript-engine**
-At this point you should have your **cloudscript-engine** installed as a dependency of your project.
+At this point you should have your **cloudscript-engine** installed as a dependency of your project. See [README.md](https://github.com/StarbreezeStudios/cloudscript-engine/blob/master/README.md) If you need help installing and setting it up.
+
+From the command line, run **cloudscript-engine**:
+
+```bash
+csengine run -t YOUR_TITLE src --inspect --monitor
+Debugger listening on ws://127.0.0.1:9229/66ae6f58-bb6d-4405-92a3-7c715097b0f4
+For help, see: https://nodejs.org/en/docs/inspector
+Cloudscript Engine running at http://localhost:3000
+Monitoring changes on src
+```
+int this example, **src** is the directory hat contains **index.js**, a module that exports your handlers as described [here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine/_edit)
+As all handlers are also contained in **src** directory, **cloudscript-engine** will be watching your files and
+reload as soon as there are changes on them.
+
+
