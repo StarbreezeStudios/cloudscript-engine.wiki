@@ -21,7 +21,13 @@ The **--inspect** option will enable debugging on your running engine.
 ## Attaching to **cloudscript-engine** process for debugging
 * In your menu bar, press **Add configuration..**
 * A dialog named *Run/Debug Configuration* appears.
-* Press the **+** sign button at the top left, and select the **Attach to Node.js/Chrome** option. Name It as desired and leave the rest of the options by default.
+* Press the **+** sign button at the top left, and select the **Attach to Node.js/Chrome** option. Name It as desired and leave the rest of the options by default. 
+* Exit this dialog with the **OK** button
+* Add as many break points as desired on your handlers' code
+* Attach to **cloudscript-engine** process starting the debugger with the green **bug** button.
+* **cloudscript-engine** command line output should show ```Debugger attached``` to let you know debugger is attached and ready.
+* As soon as your client executes a CloudScript call and it reaches the code where you put your breakpoint, the debugger will pause the execution and the line of the breakpoint will highlight. The debugger tab activates and your debugging symbols will be ready for you.
+
 
 
 
