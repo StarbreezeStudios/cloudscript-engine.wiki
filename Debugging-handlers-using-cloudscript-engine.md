@@ -20,6 +20,8 @@ The **--inspect** option will enable debugging on your running engine.
 
 ## Attaching to **cloudscript-engine** process for debugging
 * In your menu bar, press **Add configuration..**
+
+
 * A dialog named **Run/Debug Configuration** appears.
 * Press the **+** sign button at the top left, and select the **Attach to Node.js/Chrome** option. Name It as desired and leave the rest of the options by default. 
 * Exit this dialog with the **OK** button
