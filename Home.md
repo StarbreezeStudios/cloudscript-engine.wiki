@@ -1,5 +1,5 @@
 ## Description
-This document is intended to extend the **cloudscript-engine** [README.md](https://github.com/StarbreezeStudios/cloudscript-engine/blob/feat/readme-first-version/README.md) information.
+This document is intended to extend the **cloudscript-engine** [README.md](https://github.com/StarbreezeStudios/cloudscript-engine) information.
 
 ## Table of contents
 * [Project structure and handlers format](#project-structure-and-handlers-format)
