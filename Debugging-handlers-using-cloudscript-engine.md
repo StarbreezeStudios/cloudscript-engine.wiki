@@ -1,5 +1,5 @@
 # Debugging handlers using **cloudscript-engine** 
-This tutorial shows a brief example on how to debug your handlers using **cloudscript-engine**'s inspect option
+This tutorial shows a brief example on how to debug your handlers using **cloudscript-engine**'s inspect option. Any debugger can be used to achieve this but this example cover using jetbrains' WebStorm IDE.
 
 ## Running **cloudscript-engine**
 At this point you should have your **cloudscript-engine** installed as a dependency of your project. See [README.md](https://github.com/StarbreezeStudios/cloudscript-engine/blob/master/README.md) If you need help installing and setting it up.
@@ -13,8 +13,15 @@ For help, see: https://nodejs.org/en/docs/inspector
 Cloudscript Engine running at http://localhost:3000
 Monitoring changes on src
 ```
-int this example, **src** is the directory hat contains **index.js**, a module that exports your handlers as described [here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine/_edit)
+int this example, **src** is the directory that contains **index.js**, a module that exports your handlers as described [here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine/_edit)
 As all handlers are also contained in **src** directory, **cloudscript-engine** will be watching your files and
 reload as soon as there are changes on them.
+The **--inspect** option will enable debugging on your running engine.
+
+## Attaching to **cloudscript-engine** process for debugging
+* In your menu bar, press **Add configuration..**
+* A dialog named *Run/Debug Configuration* appears.
+* Press the **+** sign button at the top left, and select the **Attach to Node.js/Chrome** option. Name It as desired and leave the rest of the options by default.
+
 
 
