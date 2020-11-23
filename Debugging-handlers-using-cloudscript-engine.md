@@ -44,7 +44,7 @@ The **--inspect** option will enable debugging on your running engine.
 
 [[images/DebuggerAttached.png]]
 
-* As soon as your client executes a CloudScript call and it reaches the code where you put your breakpoint, the debugger will pause the execution and the line of the breakpoint will highlight. The debugger tab activates and your debugging symbols will be ready for you.
+* As soon as your client executes a CloudScript call and it reaches the code where you put your breakpoint, the debugger will pause the execution and the line of the breakpoint will highlight. The debugger tab activates and your debugging symbols are ready for you.
 
 [[images/BreakPointInterruption.png]]
 
