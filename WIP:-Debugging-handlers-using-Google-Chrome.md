@@ -33,7 +33,7 @@ The **--inspect** option will enable debugging on your running engine.
 [[images/GoogleInspector.png]]
 
 * When requested for permission to access to source files, press allow.
-* Now you can open any handler and add breakpoints.
+* Now you can open any handler and add breakpoints. Chrome's debugger is ready for you.
 
 [[images/ChromeBreakpoints.png]]
 
