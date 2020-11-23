@@ -99,7 +99,7 @@ Debugger listening on ws://127.0.0.1:9229/...
 ```
 
 A brief tutorials on how to debug your handlers running the engine:
-* [JetBrains' WebStorm](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
+* [JetBrains' WebStorm](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-JetBrains'-WebStorm)
 * [Google Crome](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/WIP:-Debugging-handlers-using-Google-Chrome)
 
 ## Monitoring file changes
