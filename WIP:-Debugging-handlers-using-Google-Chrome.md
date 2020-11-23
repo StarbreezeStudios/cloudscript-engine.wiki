@@ -24,6 +24,10 @@ The **--inspect** option will enable debugging on your running engine.
 [[images/ChromeInspect.png]]
 
 * Push the **inspect** link To open the Chrome debugger.
+* **cloudscript-engine** command line output should show ```Debugger attached``` to let you know debugger is attached and ready.
+
+[[images/DebuggerAttached.png]]
+
 * Go to **Sources** Tab, then **Filesystem** and press the **+** sign to add folder to workspace.
 
 [[images/GoogleInspector.png]]
