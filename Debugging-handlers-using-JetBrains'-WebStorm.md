@@ -1,5 +1,5 @@
-# Debugging handlers using **cloudscript-engine** 
-This tutorial shows a brief example on how to debug your handlers using **cloudscript-engine**'s inspect option. Any debugger can be used to achieve this but this example cover using jetbrains' WebStorm IDE.
+# Debugging handlers using **cloudscript-engine** and jetbrains' WebStorm
+This tutorial shows a brief example on how to debug your handlers using **cloudscript-engine**'s and jetbrains' WebStorm IDE.
 
 ## Running **cloudscript-engine**
 At this point you should have your **cloudscript-engine** installed as a dependency of your project. See [README.md](https://github.com/StarbreezeStudios/cloudscript-engine/blob/master/README.md) If you need help installing and setting it up.
