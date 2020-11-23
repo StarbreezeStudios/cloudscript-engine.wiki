@@ -21,6 +21,8 @@ The **--inspect** option will enable debugging on your running engine.
 ## Attaching to **cloudscript-engine** process for debugging
 In Chrome, navigate to `chrome://inspect`
 
+[[images/ChromeInspect.png]]
+
 
 ..to be continued
 
