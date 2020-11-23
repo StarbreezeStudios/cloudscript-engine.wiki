@@ -19,10 +19,17 @@ reload as soon as there are changes on them.
 The **--inspect** option will enable debugging on your running engine.
 
 ## Attaching to **cloudscript-engine** process for debugging
-In Chrome, navigate to `chrome://inspect`
+* In Chrome, navigate to `chrome://inspect`. The inspection page appears.
 
 [[images/ChromeInspect.png]]
 
+* Push the **inspect** link To open the Chrome debugger.
+* Go to **Sources** Tab, then **Filesystem** and press the **+** sign to add folder to workspace.
 
-..to be continued
+[[images/GoogleInspector.png]]
+
+* When requested for permission to access to source files, press allow.
+* Now you can open any handler and add breakpoints.
+
+[[images/ChromeBreakpoints.png]]
 
