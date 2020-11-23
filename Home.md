@@ -98,8 +98,9 @@ $ csengine run -t <YOUR_TITLE> <PATH_TO_YOUR_HANDLERS_FILE> --inspect
 Debugger listening on ws://127.0.0.1:9229/...
 ```
 
-A brief tutorial on how to debug your handlers running the engine is [here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
-
+A brief tutorials on how to debug your handlers running the engine:
+* [JetBrains' WebStorm](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
+* [Google Crome](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine)
 
 ## Monitoring file changes
 **cloudscript-engine** can watch changes on the source directory where you store your handlers so you only have to
