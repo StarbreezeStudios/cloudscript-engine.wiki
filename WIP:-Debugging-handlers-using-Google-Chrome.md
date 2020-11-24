@@ -19,7 +19,7 @@ reload as soon as there are changes on them.
 The **--inspect** option will enable debugging on your running engine.
 
 ## Attaching to **cloudscript-engine** process for debugging
-* In Chrome, navigate to <a href="chrome://inspect">ss</a>. The inspection page appears.
+* In Chrome, navigate to `chrome://inspect`. The inspection page appears.
 
 [[images/ChromeInspect.png]]
 
