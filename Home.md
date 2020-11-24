@@ -6,6 +6,7 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Setting up playfab client](#setting-up-playfab-client)
 * [Build your project](#build-your-project)
 * [Deploy your project](#deploy-your-project)
+* [Forward method](#forward-method)
 * [Debugging handlers using cloudscript-engine](#debugging-handlers-using-cloudscript-engine)
 * [Monitoring file changes](#monitoring-file-changes)
 
@@ -79,8 +80,6 @@ $ cloudscript build <source> [bundle_path]
 ``` 
 where **source** is the location of your **index.js** and **bundle_path** is the target bundle js file.
 
-
-
 ## Deploy your project
 Deploy your shiny handlers to playfab with
 
@@ -88,6 +87,23 @@ Deploy your shiny handlers to playfab with
 $ cloudscript upload [options] <title> [bundle_path]
 ``` 
 where **title** is the playfab title you want to deploy your bundle to.
+
+## Forward method.
+When using **cloudscript-engine**, all your PlayFab calls are intercepted and handled accordingly.
+
+Calls to `/Client/ExecuteCloudScript` are handled executing local handlers.
+
+The rest of the calls are forwarded to actual PlayFab services.
+**cloudscript-engine** provides two ways of doing it.
+* **Redirect forward**: This is de defalt option. With it, your client will receive a 307 redirection (As PlayFab calls use POST method).
+This redirection has to be handled internally at client side.
+* **Proxy forward**: With this option, **cloudscript-engine** does the call to PlayFab API internally and returns the result seamlessly.
+
+To choose between forward methods, use the `--forward-method <method>` (or -f) choosing between `redirect` and `proxy`.
+
+```nashorn js
+csengine run --title <YOUR_TITLE> <PATH_TO_YOUR_HANDLERS_FILE> --foward-method proxy
+``` 
 
 ## Debugging handlers using **cloudscript-engine**
 You can attach your favorite debugger to **cloudscript-engine**'s process to debug your handlers.
