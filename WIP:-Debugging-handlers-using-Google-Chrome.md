@@ -13,7 +13,7 @@ For help, see: https://nodejs.org/en/docs/inspector
 Cloudscript Engine running at http://localhost:3000
 Monitoring changes on src
 ```
-int this example, **src** is the directory that contains **index.js**, a module that exports your handlers as described [here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine/_edit)
+In this example, **src** is the directory that contains **index.js**, a module that exports your handlers as described [here](https://github.com/StarbreezeStudios/cloudscript-engine/wiki/Debugging-handlers-using-cloudscript-engine/_edit)
 As all handlers are also contained in **src** directory, **cloudscript-engine** will be watching your files and
 reload as soon as there are changes on them.
 The **--inspect** option will enable debugging on your running engine.
