@@ -9,6 +9,7 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Forward method](#forward-method)
 * [Debugging handlers using cloudscript-engine](#debugging-handlers-using-cloudscript-engine)
 * [Monitoring file changes](#monitoring-file-changes)
+* [Scaffoding](#scaffoding-since-v0011)
 
 ## Project structure and handlers format
 In order to use this framework have to organize your project and write your handlers in a specific way.
@@ -102,7 +103,7 @@ This redirection is handled internally at client side.
 To choose between forward methods, use the `--forward-method <method>` (or -f) choosing between `redirect` and `proxy`.
 
 ```nashorn js
-csengine run --title <YOUR_TITLE> <PATH_TO_YOUR_HANDLERS_FILE> --foward-method proxy
+csengine run --title <YOUR_TITLE> <PATH_TO_YOUR_HANDLERS_FILE> --foward-method <YOUR_DESIRED_METHOD>
 ``` 
 
 ## Debugging handlers using **cloudscript-engine**
@@ -128,3 +129,50 @@ $ csengine run -t <YOUR_TITLE> <PATH_TO_YOUR_HANDLERS_FILE> --monitor
 Monitoring changes on PATH_TO_YOUR_HANDLERS_FILE
 ```
 
+## Scaffoding (since v0.0.11)
+You can create a base project structure and new handlers with this feature.
+
+### Initialize a new project
+Use the `init` option of **cloudscript-engine** to create a basic project structure within your project directory.
+It will contain a sample HelloWorld handler, an index.js file exporting it and, optionally, a basic test
+
+```bash
+$ csengine init
+Creating base project structure...
+creating handlers index
+Base project structure created.
+```
+
+This will create a default init structure as follows:
+```
+.
++-- src
+|   +-- index.js
+|   +-- HelloWorld.js
++-- test
+|   +-- HelloWorld.js
+```
+
+### Creating additional handlers
+Use the `create-handlers` create-handler to create a basic handler you can start working with.
+Also a test will be created.
+
+```bash
+$ csengine create_hander <HANDLER_NAME>
+Creating handler MyHandler...
+Handler MyHandler created. Don't forget to add it to your index.js fil
+```
+
+You may also specify a specific path for you handler when providing the handler name
+```bash
+$ csengine create_hander handlers/MyHandler
+```
+
+### Scaffolding options:
+
+`--src-path` or `-s` Specifies where your handlers must be placed. by default it is `src` directory.
+`--test-path` or `-t` Specifies where your handlers' tests must be placed. by default it is `test` directory.
+`--no-tests` or `-n` Skip auto-generating tests for your new handlers.
+`--double-quotes` or `-d` By default, single quotes are used. With this option, you can change it to double quotes.
+`--force` or `-f` When creating new files, if any of them already exists, the process will stop. Using this option you 
+can force file creation.
