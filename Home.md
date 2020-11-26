@@ -95,9 +95,9 @@ Calls to `/Client/ExecuteCloudScript` are handled executing local handlers.
 
 The rest of the calls are forwarded to actual PlayFab services.
 **cloudscript-engine** provides two ways of doing it.
-* **Redirect forward**: This is de defalt option. With it, your client will receive a 307 redirection (As PlayFab calls use POST method).
+* **Redirect**: This is de default option. With it, your client will receive a 307 redirection (As PlayFab calls use POST method).
 This redirection has to be handled internally at client side.
-* **Proxy forward**: With this option, **cloudscript-engine** does the call to PlayFab API internally and returns the result seamlessly.
+* **Proxy**: With this option, **cloudscript-engine** does the call to PlayFab API internally and returns the result seamlessly.
 
 To choose between forward methods, use the `--forward-method <method>` (or -f) choosing between `redirect` and `proxy`.
 
