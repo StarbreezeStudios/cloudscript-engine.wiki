@@ -11,7 +11,7 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Forward method](#forward-method)
     * [Redirect](#redirect)
     * [Proxy](#proxy)
-    * [Choosing forward method](#choosing-forward-method)
+    * [Choosing the forward method](#choosing-the-forward-method)
 * [Debugging handlers using cloudscript-engine](#debugging-handlers-using-cloudscript-engine)
 * [Monitoring file changes](#monitoring-file-changes)
 * [Scaffolding](#scaffolding-since-v0011)
@@ -110,7 +110,7 @@ This redirection is handled internally at client side.
 ### Proxy 
 With this option, **cloudscript-engine** does the call to PlayFab API internally and returns the result seamlessly.
 
-### Choosing forward method
+### Choosing the forward method
 To choose between forward methods, use the `--forward-method <method>` (or -f) choosing between `redirect` and `proxy`.
 
 ```nashorn js
