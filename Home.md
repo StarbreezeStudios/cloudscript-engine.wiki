@@ -130,7 +130,7 @@ Monitoring changes on PATH_TO_YOUR_HANDLERS_FILE
 ```
 
 ## Scaffolding (since v0.0.11)
-You can create a base project structure and new handlers with this feature.
+**cloudscript-engine** helps you creating a base project structure and new handlers with option.
 
 ### Initialize a new project
 Use the `init` option of **cloudscript-engine** to create a basic project structure within your project directory.
