@@ -9,7 +9,7 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Forward method](#forward-method)
 * [Debugging handlers using cloudscript-engine](#debugging-handlers-using-cloudscript-engine)
 * [Monitoring file changes](#monitoring-file-changes)
-* [Scaffoding](#scaffoding-since-v0011)
+* [Scaffolding](#scaffoding-since-v0011)
 
 ## Project structure and handlers format
 In order to use this framework have to organize your project and write your handlers in a specific way.
