@@ -10,6 +10,9 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Debugging handlers using cloudscript-engine](#debugging-handlers-using-cloudscript-engine)
 * [Monitoring file changes](#monitoring-file-changes)
 * [Scaffolding](#scaffolding-since-v0011)
+    * [Initialize a new project](#initialize-a-new-project)
+    * [Creating additional handlers](#creating-additional-handlers)
+    * [Scaffolding options](#scaffolding-options)
 
 ## Project structure and handlers format
 In order to use this framework have to organize your project and write your handlers in a specific way.
