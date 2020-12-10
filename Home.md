@@ -133,8 +133,8 @@ Monitoring changes on PATH_TO_YOUR_HANDLERS_FILE
 **cloudscript-engine** helps you creating a base project structure and new handlers with option.
 
 ### Initialize a new project
-Use the `init` option of **cloudscript-engine** to create a basic project structure within your project directory.
-It will contain a sample HelloWorld handler, an index.js file exporting it and, optionally, a basic test
+Use the `init` option to create a basic project structure within your project directory.
+It will contain a sample HelloWorld handler, an index.js file exporting it and, optionally, a basic test.
 
 ```bash
 $ csengine init
@@ -150,7 +150,7 @@ This will create a default init structure as follows:
 |   +-- index.js
 |   +-- HelloWorld.js
 +-- test
-|   +-- HelloWorld.js
+    +-- HelloWorld.js
 ```
 
 ### Creating additional handlers
