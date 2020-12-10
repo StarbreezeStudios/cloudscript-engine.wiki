@@ -9,6 +9,8 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Build your project](#build-your-project)
 * [Deploy your project](#deploy-your-project)
 * [Forward method](#forward-method)
+    * [Redirect](#redirect)
+    * [Proxy](#proxy)
 * [Debugging handlers using cloudscript-engine](#debugging-handlers-using-cloudscript-engine)
 * [Monitoring file changes](#monitoring-file-changes)
 * [Scaffolding](#scaffolding-since-v0011)
@@ -101,9 +103,11 @@ Calls to `/Client/ExecuteCloudScript` are handled executing local handlers.
 
 The rest of the calls are forwarded to actual PlayFab services.
 **cloudscript-engine** provides two ways of doing it.
-* **Redirect**: This is de default option. With it, your client will receive a 307 redirection.
+### Redirect 
+This is de default option. With it, your client will receive a 307 redirection.
 This redirection is handled internally at client side.
-* **Proxy**: With this option, **cloudscript-engine** does the call to PlayFab API internally and returns the result seamlessly.
+### Proxy 
+With this option, **cloudscript-engine** does the call to PlayFab API internally and returns the result seamlessly.
 
 To choose between forward methods, use the `--forward-method <method>` (or -f) choosing between `redirect` and `proxy`.
 
