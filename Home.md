@@ -9,7 +9,7 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 * [Forward method](#forward-method)
 * [Debugging handlers using cloudscript-engine](#debugging-handlers-using-cloudscript-engine)
 * [Monitoring file changes](#monitoring-file-changes)
-* [Scaffolding](#scaffoding-since-v0011)
+* [Scaffolding](#scaffolding-since-v0011)
 
 ## Project structure and handlers format
 In order to use this framework have to organize your project and write your handlers in a specific way.
@@ -129,7 +129,7 @@ $ csengine run -t <YOUR_TITLE> <PATH_TO_YOUR_HANDLERS_FILE> --monitor
 Monitoring changes on PATH_TO_YOUR_HANDLERS_FILE
 ```
 
-## Scaffoding (since v0.0.11)
+## Scaffolding (since v0.0.11)
 You can create a base project structure and new handlers with this feature.
 
 ### Initialize a new project
