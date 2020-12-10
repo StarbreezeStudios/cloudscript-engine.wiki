@@ -154,7 +154,7 @@ This will create a default init structure as follows:
 ```
 
 ### Creating additional handlers
-Use the `create-handlers` create-handler to create a basic handler you can start working with.
+Use the `create-handlers` option to create a basic handler you can start working with.
 Also a test will be created.
 
 ```bash
@@ -163,7 +163,7 @@ Creating handler MyHandler...
 Handler MyHandler created. Don't forget to add it to your index.js fil
 ```
 
-You may also specify a specific path for you handler when providing the handler name
+You may also specify a specific path for you handlers when providing the handler name
 ```bash
 $ csengine create_hander handlers/MyHandler
 ```
