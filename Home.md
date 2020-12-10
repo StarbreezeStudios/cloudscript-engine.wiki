@@ -171,8 +171,10 @@ $ csengine create_hander handlers/MyHandler
 ### Scaffolding options:
 
 * `--src-path` or `-s` Specifies where your handlers must be placed. by default it is `src` directory.
-* `--test-path` or `-t` Specifies where your handlers' tests must be placed. by default it is `test` directory.
+* `--test-path` or `-t` Specifies where your handlers' tests must be placed. by default it is 
+`test` directory.
 * `--no-tests` or `-n` Skip auto-generating tests for your new handlers.
-* `--double-quotes` or `-d` By default, single quotes are used. With this option, you can change it to double quotes.
-* `--force` or `-f` When creating new files, if any of them already exists, the process will stop. Using this option you 
-can force file creation.
+* `--double-quotes` or `-d` By default, single quotes are used. With this option, you can change it 
+to double quotes.
+* `--force` or `-f` When creating new files, if any of them already exists, the process will stop. 
+Using this option, you can force file creation.
