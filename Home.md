@@ -3,7 +3,7 @@ This document is intended to extend the **cloudscript-engine** [README.md](https
 
 ## Table of contents
 * [Project structure and handlers format](#project-structure-and-handlers-format)
-    * [Project structure](#Project structure)
+    * [Project structure](#project-structure)
     * [Global variables resolution](#global-variables-resolution)
 * [Setting up playfab client](#setting-up-playfab-client)
 * [Build your project](#build-your-project)
